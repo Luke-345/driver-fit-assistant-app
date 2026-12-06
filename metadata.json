@@ -1,0 +1,6 @@
+{
+  "name": "Driver Fit Assistant",
+  "description": "An interactive golf driver fitting assistant that recommends a starting driver setup, shaft, and shortlist based on your swing, ball flight, and budget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
